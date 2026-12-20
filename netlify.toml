@@ -1,5 +1,6 @@
 [build]
-  command = "vite build"
+  base = "zohaib-portfolio-stage5-final/zohaib-portfolio-0b6878-main"
+  command = "pnpm install --frozen-lockfile --prod=false && pnpm run build"
   publish = "dist/client"
 [build.environment]
   NODE_VERSION = "24"
