@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zohaib-portfolio-0b6878.netlify.app/sitemap.xml
